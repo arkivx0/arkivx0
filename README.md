@@ -13,3 +13,5 @@ hey, I'm arkivx0. I mostly build small Windows and Android tools for myself and 
 - made two OWL home-screen widgets for [omarchy-widgets](https://github.com/SimonSchubert/omarchy-widgets), the widget store for the Omalauncher Android launcher: an [NWS radar tile](https://github.com/SimonSchubert/omarchy-widgets/pull/254) and a [live NWS radar wallpaper](https://github.com/SimonSchubert/omarchy-widgets/pull/252), both in [my widget folder](https://github.com/SimonSchubert/omarchy-widgets/tree/main/widgets/arkivx0)
 
 I like apps that work offline and don't phone home.
+
+RadioDroid, TOZO, GE, Cync and C by GE are trademarks of their respective owners. My apps are unofficial and are not affiliated with or endorsed by those projects or companies.
